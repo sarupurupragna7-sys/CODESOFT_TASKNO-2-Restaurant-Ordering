@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DineDesk - Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <a href="#home" class="logo">👨‍🍳 DineDesk</a>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="cart-button" onclick="toggleCart()">
+            🛒 Cart (<span id="cartCount">0</span>)
+        </button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Delicious Food,<br>
+                <span>Delivered Fresh!</span>
+            </h1>
+
+            <p>Enjoy your favourite meals with DineDesk.</p>
+
+            <a href="#menu" class="explore-btn">
+                Explore Menu <span>→</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+
+        <div class="section-heading">
+            <span></span>
+            <h2>Our Popular Menu</h2>
+            <span></span>
+        </div>
+
+        <p class="menu-subtitle">Choose your favourite food</p>
+
+        <div class="food-container" id="foodContainer"></div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+
+        <div class="about-content">
+            <h2>About DineDesk</h2>
+            <p>We serve delicious food with love and care.</p>
+        </div>
+
+        <div class="about-icon">♨</div>
+
+        <div class="contact-content" id="contact">
+            <h2>Contact Us</h2>
+            <p>✉ Email: dinedesk@gmail.com</p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 DineDesk. All Rights Reserved.</p>
+        <div class="social-icons">
+            <span>◎</span>
+            <span>f</span>
+            <span>▶</span>
+        </div>
+    </footer>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cartOverlay" onclick="closeCartOutside(event)"></div>
+
+    <!-- Cart Popup -->
+    <div class="cart-popup" id="cartPopup">
+
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart" onclick="toggleCart()">×</button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your cart is empty!</p>
+        </div>
+
+        <div class="cart-footer">
+            <h3>Total: <span id="cartTotal">₹0</span></h3>
+            <div class="cart-actions">
+                <button class="view-cart-btn" onclick="showCartDetails()">View Cart</button>
+                <button class="checkout-btn" onclick="checkout()">Checkout</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
